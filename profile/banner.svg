@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Krafter Labs</title>
+  <desc id="d">Krafter Labs. Build things.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00ADD8"/>
+      <stop offset="1" stop-color="#7EE0F5"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="15.5" fill="none" stroke="#30363d"/>
+
+  <!-- mark -->
+  <g transform="translate(120 100)">
+    <rect width="120" height="120" rx="28" fill="url(#accent)"/>
+    <path d="M38 30V90M38 60L78 30M52 52L82 90" fill="none" stroke="#0d1117" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="285" y="158" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="76" font-weight="700" fill="#f0f6fc" letter-spacing="-1">Krafter Labs</text>
+  <text x="288" y="210" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="url(#accent)">Build things.</text>
+  <text x="288" y="252" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" fill="#8b949e">Developer tools and products, built in the open.</text>
+</svg>

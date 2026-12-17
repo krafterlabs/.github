@@ -10,7 +10,7 @@ Please **do not** report security issues in public issues, discussions or pull r
 2. Choose **Report a vulnerability** to send a private report.
 3. Include the affected product and version, steps to reproduce, and the impact you expect.
 
-If that option is not available for the repository, open a minimal issue in [`community`](https://github.com/krafterlabs/community/issues/new/choose) asking for a private contact channel. Do not include technical details in that issue.
+If that option is not available for the repository, open a minimal issue in the [`community`](https://github.com/krafterlabs/community/issues/new/choose) repository asking for a private contact channel. Do not include technical details in that issue. This also applies to Freehold and other products whose source is private.
 
 ## What to expect
 

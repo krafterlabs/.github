@@ -1,21 +1,17 @@
 <div align="center">
 
-# Krafter Labs
-
-### Build things.
-
-A software lab from India, building developer tools and products in the open.
+<img src="https://raw.githubusercontent.com/krafterlabs/.github/master/profile/banner.svg" alt="Krafter Labs. Build things." width="100%">
 
 <br>
 
 ![Founded](https://img.shields.io/badge/Founded-2026-0d1117?style=for-the-badge)
-![Based in](https://img.shields.io/badge/Based_in-India-0d1117?style=for-the-badge)
-![Open source](https://img.shields.io/badge/Open_source-MIT-0d1117?style=for-the-badge)
+![Based in](https://img.shields.io/badge/Based_in-Bangalore%2C_India-0d1117?style=for-the-badge)
+![Products](https://img.shields.io/badge/Products-2-0d1117?style=for-the-badge)
 ![Built with](https://img.shields.io/badge/Built_with-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
 <br>
 
-[**Products**](#products) &nbsp;·&nbsp; [**How we work**](#how-we-work-in-public) &nbsp;·&nbsp; [**Community**](#community) &nbsp;·&nbsp; [**Team**](#team)
+[**Products**](#products) &nbsp;·&nbsp; [**How we work**](#how-we-work-in-public) &nbsp;·&nbsp; [**Community**](#community) &nbsp;·&nbsp; [**Team**](#team) &nbsp;·&nbsp; [**Links**](#links)
 
 </div>
 
@@ -23,7 +19,7 @@ A software lab from India, building developer tools and products in the open.
 
 ## About
 
-Krafter Labs is a software lab based in India, founded in 2026. We build practical tools and products, and we ship them with public releases, a public roadmap and one clear place for feedback.
+Krafter Labs is a software lab based in Bangalore, India, founded in 2026. We build practical tools and products, and we ship them with public releases, a public roadmap and one clear place for feedback.
 
 Some of our work is open source. Some of it stays private while it matures. Everything we release is announced in the open.
 
@@ -34,7 +30,7 @@ Some of our work is open source. Some of it stays private while it matures. Ever
 | | Product | What it does | Status |
 |:-:|---|---|---|
 | 🧭 | [**ACP**](https://github.com/krafterlabs/agent-control-plane) | A local control plane for coding agents. It routes tasks to providers (Claude, Gemini, Cursor, Codex or any command), prevents collisions between agents, runs workers in tmux and shows everything on a terminal dashboard, all in one Go binary. | ![Release](https://img.shields.io/github/v/release/krafterlabs/agent-control-plane?label=release&color=00ADD8) Open source, MIT |
-| 🏡 | **Freehold** | Details coming soon. <!-- TODO: add a one-line description of Freehold before publishing --> | Private. Releases are published in [Community](https://github.com/krafterlabs/community/releases) |
+| 🏡 | [**Freehold**](https://freehold.harshitbargujar.in) | A web highlighter that lets you highlight any page, note why it mattered, tag it and search it later. Notes stay in one SQLite file on your own machine, with no account, server or telemetry. macOS and Chromium browsers. | [Chrome Web Store](https://chromewebstore.google.com/detail/freehold-%E2%80%94-web-highlighte/famohngjbbcfccdoggpajgibdlmdigap). Source is private. Updates are published in [Community](https://github.com/krafterlabs/community/releases) |
 
 ### Try ACP
 
@@ -90,8 +86,18 @@ The installer verifies a checksum before installing. Read the [README](https://g
 
 <br>
 
+## Links
+
+| | |
+|:-:|---|
+| 🏡 | [Freehold website](https://freehold.harshitbargujar.in) · [Install guide](https://freehold.harshitbargujar.in/#install) · [Privacy](https://freehold.harshitbargujar.in/privacy) |
+| 🧭 | [ACP on GitHub](https://github.com/krafterlabs/agent-control-plane) |
+| 👤 | [Founder's portfolio](https://harshitbargujar.in) |
+
+<br>
+
 <div align="center">
 
-<sub>© 2026 Krafter Labs · Released under the [MIT License](https://github.com/krafterlabs/community/blob/master/LICENSE)</sub>
+<sub>© 2026 Krafter Labs · Each project is released under the license stated in its own repository</sub>
 
 </div>

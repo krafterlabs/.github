@@ -8,6 +8,7 @@ Thanks for using Krafter Labs software. Here is where to go for what you need.
 | Suggest a feature | [Feature request](https://github.com/krafterlabs/community/issues/new?template=feature_request.yml) |
 | Download a release | [Releases](https://github.com/krafterlabs/community/releases) |
 | See what is planned | [Roadmap](https://github.com/orgs/krafterlabs/projects) |
+| Install or learn about Freehold | [Freehold install guide](https://freehold.harshitbargujar.in/#install) |
 | Report a security issue | [Security policy](SECURITY.md) |
 
 ## Before you open an issue
