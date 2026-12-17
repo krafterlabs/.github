@@ -22,7 +22,7 @@ We are committed to providing a welcoming and inclusive environment for all comm
 
 ## Reporting
 
-If you experience or witness unacceptable behavior, please report it by contacting the maintainers directly.
+If you experience or witness unacceptable behavior, please report it to the maintainers through the [`community`](https://github.com/krafterlabs/community/issues/new/choose) repository. If the report involves private details, open an issue that says only that you have a conduct concern, and we will arrange a private way to continue. Do not post personal information in a public issue.
 
 ## Enforcement
 
