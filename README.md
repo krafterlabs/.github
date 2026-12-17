@@ -1,0 +1,24 @@
+# krafterlabs/.github
+
+Organization-wide defaults for [Krafter Labs](https://github.com/krafterlabs).
+
+This repository is public. It holds only files meant to be seen by everyone, and nothing about private products.
+
+| File | Purpose |
+|---|---|
+| [`profile/README.md`](profile/README.md) | The public profile shown on the [organization page](https://github.com/krafterlabs) |
+| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Default code of conduct for repositories that do not define their own |
+| [`SECURITY.md`](SECURITY.md) | Default security policy and how to report a vulnerability |
+| [`SUPPORT.md`](SUPPORT.md) | Where to get help, report bugs and request features |
+
+GitHub applies the root community health files to every organization repository that lacks its own copy.
+
+## Editing the profile
+
+1. Edit `profile/README.md` and open a pull request.
+2. Keep it public-safe. Do not name private repositories, internal tools, customers or unreleased details.
+3. Merge to `master`. The organization page updates automatically.
+
+## License
+
+[MIT](https://github.com/krafterlabs/community/blob/master/LICENSE)
