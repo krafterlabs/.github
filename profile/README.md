@@ -29,7 +29,7 @@ Some of our work is open source. Some of it stays private while it matures. Ever
 
 | | Product | What it does | Status |
 |:-:|---|---|---|
-| 🧭 | [**ACP**](https://github.com/krafterlabs/agent-control-plane) | A local control plane for coding agents. It routes tasks to providers (Claude, Gemini, Cursor, Codex or any command), prevents collisions between agents, runs workers in tmux and shows everything on a terminal dashboard, all in one Go binary. | ![Release](https://img.shields.io/github/v/release/krafterlabs/agent-control-plane?label=release&color=00ADD8) Open source, MIT |
+| 🧭 | [**ACP**](https://github.com/krafterlabs/agent-control-plane) | A local control plane for coding agents. It routes tasks to providers (Claude, Gemini, Cursor, Codex or any command), prevents collisions between agents, runs workers in tmux and shows everything on a local web dashboard, all in one Go binary. | ![Release](https://img.shields.io/github/v/release/krafterlabs/agent-control-plane?label=release&color=00ADD8) Open source, MIT |
 | 🏡 | [**Freehold**](https://freehold.harshitbargujar.in) | A web highlighter that lets you highlight any page, note why it mattered, tag it and search it later. Notes stay in one SQLite file on your own machine, with no account, server or telemetry. macOS and Chromium browsers. | [Chrome Web Store](https://chromewebstore.google.com/detail/freehold-%E2%80%94-web-highlighte/famohngjbbcfccdoggpajgibdlmdigap). Source is private. Updates are published in [Community](https://github.com/krafterlabs/community/releases) |
 
 ### Try ACP
@@ -39,7 +39,7 @@ Needs Linux or macOS, tmux 3.2 or newer and curl.
 ```sh
 curl -fsSL https://raw.githubusercontent.com/krafterlabs/agent-control-plane/master/install.sh | sh
 acp doctor   # check tmux, PATH and provider CLIs
-acp tui      # open the dashboard
+acp dashboard --open   # open the web dashboard
 ```
 
 The installer verifies a checksum before installing. Read the [README](https://github.com/krafterlabs/agent-control-plane#readme) for the full command reference.
