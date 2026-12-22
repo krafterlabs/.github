@@ -7,8 +7,8 @@
       <stop offset="1" stop-color="#161b22"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#00ADD8"/>
-      <stop offset="1" stop-color="#7EE0F5"/>
+      <stop offset="0" stop-color="#F2A93B"/>
+      <stop offset="1" stop-color="#FFD089"/>
     </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
@@ -19,9 +19,10 @@
   <rect x="0.5" y="0.5" width="1199" height="319" rx="15.5" fill="none" stroke="#30363d"/>
 
   <!-- mark -->
-  <g transform="translate(120 100)">
-    <rect width="120" height="120" rx="28" fill="url(#accent)"/>
-    <path d="M38 30V90M38 60L78 30M52 52L82 90" fill="none" stroke="#0d1117" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(120 100) scale(3.75)">
+    <rect width="32" height="32" rx="7" fill="#14161F" stroke="#30363d" stroke-width="0.4"/>
+    <path d="M6.25 7h5v18h-5zM13.25 16 20.25 7h5.5l-9 11.5z" fill="#fff"/>
+    <path d="M15.75 14.5 25.75 25h-6.5l-6-6.5z" fill="#F2A93B"/>
   </g>
 
   <!-- wordmark -->
