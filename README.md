@@ -10,8 +10,9 @@ This repository is public. It holds only files meant to be seen by everyone, and
 | [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Default code of conduct for repositories that do not define their own |
 | [`SECURITY.md`](SECURITY.md) | Default security policy and how to report a vulnerability |
 | [`SUPPORT.md`](SUPPORT.md) | Where to get help, report bugs and request features |
+| [`pull_request_template.md`](pull_request_template.md) | Default pull request description for repositories that do not define their own |
 
-GitHub applies the root community health files to every organization repository that lacks its own copy.
+GitHub applies these root community health files to every organization repository that lacks its own copy.
 
 ## Editing the profile
 
