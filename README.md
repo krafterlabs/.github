@@ -11,8 +11,15 @@ This repository is public. It holds only files meant to be seen by everyone, and
 | [`SECURITY.md`](SECURITY.md) | Default security policy and how to report a vulnerability |
 | [`SUPPORT.md`](SUPPORT.md) | Where to get help, report bugs and request features |
 | [`pull_request_template.md`](pull_request_template.md) | Default pull request description for repositories that do not define their own |
+| [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE) | The only copy of the issue forms: Bug, Feature, Task, Epic |
 
-GitHub applies these root community health files to every organization repository that lacks its own copy.
+GitHub applies these files to every organization repository that lacks its own copy.
+
+## Issue forms
+
+Do not add an `ISSUE_TEMPLATE` folder to any other repository: one file there, even `config.yml`, hides all of these.
+
+Each form adds the issue to the organization's project board when its author can write to the board. Issues filed by the API or `gh issue create` skip the forms: add `--project "Krafter Labs"`.
 
 ## Editing the profile
 
