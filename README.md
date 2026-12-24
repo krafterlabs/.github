@@ -19,7 +19,7 @@ GitHub applies these files to every organization repository that lacks its own c
 
 Do not add an `ISSUE_TEMPLATE` folder to any other repository: one file there, even `config.yml`, hides all of these.
 
-Each form adds the issue to the organization's project board when its author can write to the board. Issues filed by the API or `gh issue create` skip the forms: add `--project "Krafter Labs"`.
+Each form assigns the issue to the owner. It also adds it to the organization's project board when its author can write to the board. Issues filed by the API or `gh issue create` skip the forms: add `--project "Krafter Labs"`.
 
 ## Editing the profile
 
