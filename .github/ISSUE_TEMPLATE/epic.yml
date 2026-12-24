@@ -3,6 +3,7 @@ description: A goal made of several tickets (maintainers)
 title: "[Epic]: "
 labels: ["epic", "needs-triage"]
 projects: ["krafterlabs/3"]
+assignees: ["0xStackRover"]
 body:
   - type: markdown
     attributes:

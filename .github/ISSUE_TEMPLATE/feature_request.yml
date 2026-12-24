@@ -4,6 +4,7 @@ title: "[Feature]: "
 type: Feature
 labels: ["needs-triage"]
 projects: ["krafterlabs/3"]
+assignees: ["0xStackRover"]
 body:
   - type: markdown
     attributes:
