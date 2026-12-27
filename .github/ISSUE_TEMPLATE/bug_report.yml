@@ -14,14 +14,13 @@ body:
   - type: dropdown
     id: team
     attributes:
-      label: Team
+      label: Product
       options:
         - Freehold
         - ACP
-        - Touchstone
         - Organisation
     validations:
-      required: true
+      required: false
   - type: textarea
     id: what
     attributes:
