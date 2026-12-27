@@ -2,7 +2,6 @@ name: "📖 Story"
 description: One user need, a few days of work (maintainers)
 type: Story
 labels: ["needs-triage"]
-projects: ["krafterlabs/3"]
 assignees: ["0xStackRover"]
 body:
   - type: markdown

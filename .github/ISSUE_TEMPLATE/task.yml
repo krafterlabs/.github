@@ -2,7 +2,6 @@ name: "🛠 Task"
 description: A planned piece of work (maintainers)
 type: Task
 labels: ["needs-triage"]
-projects: ["krafterlabs/3"]
 assignees: ["0xStackRover"]
 body:
   - type: markdown

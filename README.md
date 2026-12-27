@@ -19,7 +19,7 @@ GitHub applies these files to every organization repository that lacks its own c
 
 Do not add an `ISSUE_TEMPLATE` folder to any other repository: one file there, even `config.yml`, hides all of these.
 
-Each form assigns the issue to the owner. It also adds it to the organization's project board when its author can write to the board. Issues filed by the API or `gh issue create` skip the forms: add `--project "Krafter Labs Roadmap"`.
+Each form assigns the issue to the owner. Boards pick issues up by auto-add: `community` goes to the public Krafter Labs Roadmap, private work to a separate private board. The forms name no board, so private work never lands on the public one.
 
 ## Editing the profile
 
