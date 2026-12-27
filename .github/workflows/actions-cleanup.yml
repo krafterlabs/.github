@@ -1,0 +1,30 @@
+# One clean-up for the whole organization: deletes the oldest caches and
+# artifacts once a limit in scripts/actions-cleanup.sh is passed.
+# ACTIONS_CLEANUP_TOKEN: a fine-grained token for all repositories with
+# "Actions: read and write" and nothing else.
+name: actions-cleanup
+
+on:
+  schedule:
+    - cron: "37 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: actions-cleanup
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: bash scripts/actions-cleanup.sh
+        env:
+          GH_TOKEN: ${{ secrets.ACTIONS_CLEANUP_TOKEN }}
