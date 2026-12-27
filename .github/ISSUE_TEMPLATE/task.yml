@@ -18,9 +18,10 @@ body:
       options:
         - Freehold
         - ACP
+        - Touchstone
         - Organisation
     validations:
-      required: false
+      required: true
   - type: textarea
     id: what
     attributes:
