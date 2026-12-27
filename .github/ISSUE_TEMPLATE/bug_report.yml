@@ -2,7 +2,6 @@ name: "🐛 Bug Report"
 description: Something is broken
 type: Bug
 labels: ["needs-triage"]
-projects: ["krafterlabs/3"]
 assignees: ["0xStackRover"]
 body:
   - type: markdown
