@@ -1,6 +1,5 @@
 name: "🐛 Bug Report"
 description: Something is broken
-title: "[Bug]: "
 type: Bug
 labels: ["needs-triage"]
 projects: ["krafterlabs/3"]

@@ -1,6 +1,5 @@
 name: "🗺 Epic"
 description: A big goal made of several features (maintainers)
-title: "[Epic]: "
 type: Epic
 labels: ["needs-triage"]
 projects: ["krafterlabs/3"]

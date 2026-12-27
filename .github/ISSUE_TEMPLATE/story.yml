@@ -1,6 +1,5 @@
 name: "📖 Story"
 description: One user need, a few days of work (maintainers)
-title: "[Story]: "
 type: Story
 labels: ["needs-triage"]
 projects: ["krafterlabs/3"]

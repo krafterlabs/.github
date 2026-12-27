@@ -1,6 +1,5 @@
 name: "🛠 Task"
 description: A planned piece of work (maintainers)
-title: "[Task]: "
 type: Task
 labels: ["needs-triage"]
 projects: ["krafterlabs/3"]
