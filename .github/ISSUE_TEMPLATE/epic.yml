@@ -1,14 +1,15 @@
 name: "🗺 Epic"
-description: A goal made of several tickets (maintainers)
+description: A big goal made of several features (maintainers)
 title: "[Epic]: "
-labels: ["epic", "needs-triage"]
+type: Epic
+labels: ["needs-triage"]
 projects: ["krafterlabs/3"]
 assignees: ["0xStackRover"]
 body:
   - type: markdown
     attributes:
       value: |
-        Add the tickets as sub-issues after creating the epic.
+        Add its features as sub-issues after creating the epic.
         Never paste passwords or keys: some issues are public. Report security problems [privately](https://github.com/krafterlabs/.github/blob/master/SECURITY.md).
   - type: dropdown
     id: team

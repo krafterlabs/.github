@@ -1,0 +1,66 @@
+name: "📖 Story"
+description: One user need, a few days of work (maintainers)
+title: "[Story]: "
+type: Story
+labels: ["needs-triage"]
+projects: ["krafterlabs/3"]
+assignees: ["0xStackRover"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One need of one user. Add it as a sub-issue of its Feature, and its tasks under it.
+        Never paste passwords or keys: some issues are public. Report security problems [privately](https://github.com/krafterlabs/.github/blob/master/SECURITY.md).
+  - type: dropdown
+    id: team
+    attributes:
+      label: Team
+      options:
+        - Freehold
+        - ACP
+        - Touchstone
+        - Organisation
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What
+      description: "As a ..., I want ..., so that ..."
+      value: "As a , I want , so that ."
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: "The problem or goal behind it."
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: "Who is affected, and any risk or breaking change."
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How
+      description: "Approach and acceptance criteria."
+      value: |
+        **Approach**
+        
+        
+        **Acceptance criteria**
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: release
+    attributes:
+      label: Release notes
+      description: "One user-facing line, or \"None\"."
+    validations:
+      required: true

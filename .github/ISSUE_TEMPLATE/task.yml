@@ -9,7 +9,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        One deliverable that fits in about a week. Larger work is an Epic.
+        One deliverable that fits in about a week. Larger work is a Story or a Feature. Add it as a sub-issue of its parent.
         Never paste passwords or keys: some issues are public. Report security problems [privately](https://github.com/krafterlabs/.github/blob/master/SECURITY.md).
   - type: dropdown
     id: team

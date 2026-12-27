@@ -11,7 +11,7 @@ This repository is public. It holds only files meant to be seen by everyone, and
 | [`SECURITY.md`](SECURITY.md) | Default security policy and how to report a vulnerability |
 | [`SUPPORT.md`](SUPPORT.md) | Where to get help, report bugs and request features |
 | [`pull_request_template.md`](pull_request_template.md) | Default pull request description for repositories that do not define their own |
-| [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE) | The only copy of the issue forms: Bug, Feature, Task, Epic |
+| [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE) | The only copy of the issue forms: Bug, Feature, Story, Task, Epic |
 
 GitHub applies these files to every organization repository that lacks its own copy.
 
