@@ -6,8 +6,7 @@
 
 ![Founded](https://img.shields.io/badge/Founded-2026-0d1117?style=for-the-badge)
 ![Based in](https://img.shields.io/badge/Based_in-Bangalore%2C_India-0d1117?style=for-the-badge)
-![Products](https://img.shields.io/badge/Products-2-0d1117?style=for-the-badge)
-![Built with](https://img.shields.io/badge/Built_with-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Products](https://img.shields.io/badge/Products-3-0d1117?style=for-the-badge)
 
 <br>
 
@@ -31,6 +30,14 @@ Some of our work is open source. Some of it stays private while it matures. Ever
 |:-:|---|---|---|
 | 🧭 | [**ACP**](https://github.com/krafterlabs/agent-control-plane) | A local control plane for coding agents. It routes tasks to providers (Claude, Gemini, Cursor, Codex or any command), prevents collisions between agents, runs workers in tmux and shows everything on a local web dashboard, all in one Go binary. | ![Release](https://img.shields.io/github/v/release/krafterlabs/agent-control-plane?label=release&color=00ADD8) Open source, MIT |
 | 🏡 | [**Freehold**](https://freehold.harshitbargujar.in) | A web highlighter that lets you highlight any page, note why it mattered, tag it and search it later. Notes stay in one SQLite file on your own machine, with no account, server or telemetry. macOS and Chromium browsers. | [Chrome Web Store](https://chromewebstore.google.com/detail/freehold-%E2%80%94-web-highlighte/famohngjbbcfccdoggpajgibdlmdigap). Source is private. Updates are published in [Community](https://github.com/krafterlabs/community/releases) |
+| 🚓 | [**Gully Getaway**](https://github.com/krafterlabs/game-gully-getaway) | A free 2.5D endless runner for Android: outrun a police car through busy desi streets. Built with Godot. | [Test build APK](https://github.com/krafterlabs/game-gully-getaway/releases). Source is public, all rights reserved |
+
+### For developers
+
+| Repository | What it is | Get it |
+|---|---|---|
+| [`skills`](https://github.com/krafterlabs/skills) | Claude Code plugin marketplace for the Krafter Labs toolchain | `claude plugin marketplace add krafterlabs/skills` |
+| [`homebrew-tap`](https://github.com/krafterlabs/homebrew-tap) | Homebrew formulae and casks | `brew tap krafterlabs/tap` |
 
 ### Try ACP
 
